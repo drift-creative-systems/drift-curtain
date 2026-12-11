@@ -4,6 +4,9 @@ All notable changes to this project are documented here. The format is based on 
 
 ## [Unreleased]
 
+### Changed
+- Tested up to WordPress 7.2.
+
 ### Fixed
 - The copyright year in the admin footer is a range once the year changes: 2026 now, 2026–2027 from next year.
 
